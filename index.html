@@ -1,34 +1,208 @@
+<!-- Type de document HTML -->
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
     <title>ECO EATS</title>
-</head>
-<body>
+    <link rel="stylesheet" href="style.css" />
+
+    <!--Import materialize.css-->
+    <link
+      type="text/css"
+      rel="stylesheet"
+      href="materialize/css/materialize.min.css"
+      media="screen,projection"
+    />
+  </head>
+
+  <body>
     <header>
-        <menu>
-            <li><a href="">À propos</a></li>
-            <li><a href="">Menu</a></li>
-            <li><a href="">Comment ça marche</a></li>
-        </menu>
- 
+      <img
+        src="Logo.png"
+        alt="Logo ECO EATS représentant le croisement d'une fourchette 
+        et d'un couteau avec une graphique de feuilles vertes"
+        width="100"
+        height="100"
+      />
+
+      <menu>
+        <li><a href="#APropos">À propos</a></li>
+        <li><a href="#Menu">Menu</a></li>
+        <li><a href="#CommentCaMarche">Comment ça marche ?</a></li>
+      </menu>
     </header>
 
     <!--Section À propos-->
-    <section>
+    <section id="APropos">
+      <h1>
+        À propos de notre service de
+        <strong
+          >livraison de <mark>repas</mark> bio <mark>à domicile</mark></strong
+        >
+      </h1>
+      <!--Une brève description du service offert.-->
+      <p>
+        Chez <b>ECO EATS</b>, nous croyons qu’une alimentation saine est un
+        droit, pas un luxe. Nous vous proposons des repas savoureux, 100 %
+        <mark>bio</mark>, élaborés à partir de <mark>produits frais</mark>, de
+        saison et issus d’une agriculture respectueuse de l’environnement. Nos
+        plats sont préparés avec soin par des chefs passionnés, sans additifs
+        artificiels ni conservateurs.
+      </p>
 
+      <h2>Livraison à domicile, simplement & utilement</h2>
+      <ul>
+        <li>
+          <b>Praticité</b> : commandez en ligne ou via notre application ;
+          choisissez le jour et le créneau horaire qui vous conviennent.
+        </li>
+        <li>
+          <b>Flexibilité</b> : options végétarienne, végane, sans gluten, etc.,
+          adaptées à vos préférences et à vos besoins alimentaires. Engagement
+          durable : emballages écologiques, circuits courts pour les
+          ingrédients, réduction des déchets à chaque étape.
+        </li>
+        <li>
+          <mark><b>Qualité & traçabilité</b></mark> : ingrédients bio certifiés,
+          <mark>producteurs locaux</mark> à l’honneur, transparence sur la
+          provenance et la composition des plats
+        </li>
+      </ul>
     </section>
 
-     <!--Section Menu-->
-    <section>
-        
+    <!--Section Menu-->
+    <section id="Menu">
+      <h1>Menu</h1>
+      <!-- Liste de quelques plats proposés, avec photos et prix. -->
+      <ul>
+        <!-- Plat 1 -->
+
+        <li>
+          <h2>Gratin d'endives au jambon</h2>
+          <img
+            src="GratinEndivesAuJambon.jpg"
+            alt="Gratin d'endives au jambon"
+            width="100"
+            height="100"
+          />
+          <h3>Prix : 12,00€</h3>
+        </li>
+
+        <!-- Plat 2 -->
+        <li>
+          <h2>Lasagnes</h2>
+          <img src="Lasagnes.avif" alt="Lasagnes" width="100" height="100" />
+          <h3>Prix : 12,50€</h3>
+        </li>
+
+        <!-- Plat 3 -->
+        <li>
+          <h2>Gratin de cabillaud aux épinards</h2>
+          <img
+            src="GratinDeCabillaudAuxÉpinards.jpg"
+            alt="Gratin de cabillaud aux épinards"
+            width="100"
+            height="100"
+          />
+          <h3>Prix : 13€</h3>
+        </li>
+      </ul>
     </section>
 
-     <!--Section Comment ça marche-->
-    <section>
-        
+    <!--Section Comment ça marche-->
+    <section id="CommentCaMarche">
+      <h1>Comment ça marche ?</h1>
+      <!-- Explication du processus de commande. -->
+      <ol>
+        <li>
+          Choisissez vos repas
+          <ul>
+            <li>Rendez-vous sur notre site</li>
+            <li>
+              Parcourez notre menu de plats bio, cuisinés chaque jour à partir
+              de produits frais et locaux.
+            </li>
+            <li>
+              Sélectionnez les recettes qui vous font envie et adaptez votre
+              panier selon vos besoins (options végétariennes, véganes, sans
+              gluten, etc.).
+            </li>
+          </ul>
+        </li>
+
+        <li>
+          Validez votre commande
+          <ul>
+            <li>Créez un compte ou connectez-vous.</li>
+            <li>
+              Indiquez vos préférences (allergies, portions, formules
+              récurrentes).
+            </li>
+            <li>Choisissez la date et le créneau horaire de livraison.</li>
+            <li>
+              Réglez en ligne en toute sécurité (CB, PayPal, ou autres moyens de
+              paiement disponibles).
+            </li>
+          </ul>
+        </li>
+
+        <li>
+          Recevez vos repas bio à domicile
+          <ul>
+            <li>
+              Nos livreurs vous apportent vos plats à l’adresse indiquée, dans
+              des emballages écologiques et recyclables.
+            </li>
+            <li>
+              Vous recevez vos repas prêts à déguster, sans préparation
+              supplémentaire.
+            </li>
+          </ul>
+        </li>
+
+        <li>
+          Savourez et recommencez
+          <ul>
+            <li>Profitez d’un moment sain, pratique et gourmand.</li>
+            <li>
+              Vous pouvez programmer vos prochaines commandes ou opter pour un
+              abonnement hebdomadaire afin de gagner du temps.
+            </li>
+          </ul>
+        </li>
+      </ol>
     </section>
-    
-</body>
+
+    <form name="FormContact" method="get" target="_self">
+      <fieldset>
+        <legend>Formulaire de contact</legend>
+
+        <label for="prénom">Prénom :</label>
+        <input name="prénom" id="Prénom" type="text" required />
+
+        <label for="nom">Nom :</label>
+        <input name="nom" id="nom" type="text" required />
+
+        <label for="e-mail">E-mail :</label>
+        <input name="e-mail" id="e-mail" type="mail" required />
+
+        <label for="select-motif">Motif :</label>
+        <select name="motif" id="select-motif">
+          <option value="devis">Devis</option>
+          <option value="question">Question</option>
+        </select>
+
+        <textarea name="message" id="message">Message</textarea>
+
+      </fieldset>
+
+    </form>
+
+    <!--JavaScript at end of body for optimized loading-->
+    <script
+      type="text/javascript"
+      src="materialize/js/materialize.min.js"
+    ></script>
+  </body>
 </html>
