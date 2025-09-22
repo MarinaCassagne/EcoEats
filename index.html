@@ -3,17 +3,17 @@
 
 <html lang="fr">
   <head>
-    <meta charset="UTF-8" />
+    <meta charset="UTF-8"/>
     <title>ECO EATS</title>
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="style.css"/>
 
-    <!--Import materialize.css-->
+    <!--Import materialize.css
     <link
       type="text/css"
       rel="stylesheet"
       href="materialize/css/materialize.min.css"
       media="screen,projection"
-    />
+    />-->
   </head>
 
   <body>
@@ -178,31 +178,58 @@
       <fieldset>
         <legend>Formulaire de contact</legend>
 
-        <label for="prénom">Prénom :</label>
-        <input name="prénom" id="Prénom" type="text" required />
+        <label for="firstName">Prénom :</label>
+        <input name="firstName" id="firstName" type="text" required />
 
-        <label for="nom">Nom :</label>
-        <input name="nom" id="nom" type="text" required />
+        <label for="lastName">Nom :</label>
+        <input name="lastName" id="lastName" type="text" required />
+        
+        
+        <label for="eMail">E-mail :</label>
+        <input name="eMail" id="eMail" type="email" required />
+            
 
-        <label for="e-mail">E-mail :</label>
-        <input name="e-mail" id="e-mail" type="mail" required />
-
-        <label for="select-motif">Motif :</label>
-        <select name="motif" id="select-motif">
+        <label for="selectMotif">Motif :</label>
+        <select name="motif" id="selectMotif">
           <option value="devis">Devis</option>
           <option value="question">Question</option>
         </select>
+              
+        <label for="message">Message :</label>
+        <textarea name="message" id="message"></textarea>
 
-        <textarea name="message" id="message">Message</textarea>
+        <label for="envoyer">Message :</label>
+        <input name="envoyer" id="envoyer" id type="submit" value="Envoyer"/>
 
       </fieldset>
 
     </form>
 
-    <!--JavaScript at end of body for optimized loading-->
+    <!--JavaScript at end of body for optimized loading
     <script
       type="text/javascript"
       src="materialize/js/materialize.min.js"
-    ></script>
+    ></script>-->
+    
+    <footer>
+
+    <!-- Réseaux sociaux -->
+     <ul>
+        <li><a href="https://www.facebook.com/">Facebook</a></li>
+     </ul>
+
+     <ul>
+        <li><a href="https://x.com/">Twitter</a></li>
+     </ul>
+  
+     <ul>
+        <li><a href="https://www.instagram.com">Instagram</a></li>
+     </ul>
+     
+      <!-- Mentions légales -->
+      <p>&#169; 2025 by Marina CASSAGNE </p>
+      
+    </footer>
+
   </body>
 </html>
