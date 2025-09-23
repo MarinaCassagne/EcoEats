@@ -1,0 +1,14 @@
+header {
+    display: flex;
+}
+
+menu {
+    display: flex;
+    gap:20px;
+}
+
+footer ul {
+    display: flex;
+    justify-content: center;
+    gap:20px;
+}

@@ -3,10 +3,8 @@
 
 <html lang="fr">
   <head>
-    <meta charset="UTF-8"/>
+    <meta charset="UTF-8" />
     <title>ECO EATS</title>
-    <link rel="stylesheet" href="style.css"/>
-
     <!--Import materialize.css
     <link
       type="text/css"
@@ -14,6 +12,7 @@
       href="materialize/css/materialize.min.css"
       media="screen,projection"
     />-->
+    <link rel="stylesheet" href="style.css" />
   </head>
 
   <body>
@@ -26,6 +25,7 @@
         height="100"
       />
 
+      <h1>ECO EATS</h1>
       <menu>
         <li><a href="#APropos">À propos</a></li>
         <li><a href="#Menu">Menu</a></li>
@@ -35,12 +35,12 @@
 
     <!--Section À propos-->
     <section id="APropos">
-      <h1>
+      <h2>
         À propos de notre service de
         <strong
           >livraison de <mark>repas</mark> bio <mark>à domicile</mark></strong
         >
-      </h1>
+      </h2>
       <!--Une brève description du service offert.-->
       <p>
         Chez <b>ECO EATS</b>, nous croyons qu’une alimentation saine est un
@@ -183,26 +183,22 @@
 
         <label for="lastName">Nom :</label>
         <input name="lastName" id="lastName" type="text" required />
-        
-        
+
         <label for="eMail">E-mail :</label>
         <input name="eMail" id="eMail" type="email" required />
-            
 
         <label for="selectMotif">Motif :</label>
         <select name="motif" id="selectMotif">
           <option value="devis">Devis</option>
           <option value="question">Question</option>
         </select>
-              
+
         <label for="message">Message :</label>
         <textarea name="message" id="message"></textarea>
 
         <label for="envoyer">Message :</label>
-        <input name="envoyer" id="envoyer" id type="submit" value="Envoyer"/>
-
+        <input name="envoyer" id="envoyer" type="submit" value="Envoyer" />
       </fieldset>
-
     </form>
 
     <!--JavaScript at end of body for optimized loading
@@ -210,26 +206,53 @@
       type="text/javascript"
       src="materialize/js/materialize.min.js"
     ></script>-->
-    
+
     <footer>
+      <!-- Réseaux sociaux -->
+      <ul>
+        <li>
+          <a href="https://www.facebook.com/"
+            ><img
+              src="/icone/facebook.png"
+              alt="icone facebook"
+              height="30"
+              width="30"
+          /></a>
+        </li>
 
-    <!-- Réseaux sociaux -->
-     <ul>
-        <li><a href="https://www.facebook.com/">Facebook</a></li>
-     </ul>
+        <li>
+          <a href="https://x.com/"
+            ><img
+              src="/icone/twitter.png"
+              alt="icone twitter"
+              height="30"
+              width="30"
+          /></a>
+        </li>
 
-     <ul>
-        <li><a href="https://x.com/">Twitter</a></li>
-     </ul>
-  
-     <ul>
-        <li><a href="https://www.instagram.com">Instagram</a></li>
-     </ul>
-     
+        <li>
+          <a href="https://www.instagram.com"
+            ><img
+              src="/icone/instagram.png"
+              alt="icone instagram"
+              height="30"
+              width="30"
+          /></a>
+        </li>
+
+        <li>
+          <a href="hhttps://www.linkedin.com/"
+            ><img
+              src="/icone/linkedin.png"
+              alt="icone linkedin"
+              height="30"
+              width="30"
+          /></a>
+        </li>
+      </ul>
+
       <!-- Mentions légales -->
-      <p>&#169; 2025 by Marina CASSAGNE </p>
-      
+      <p>&#169; 2025 by Marina CASSAGNE</p>
     </footer>
-
   </body>
 </html>
